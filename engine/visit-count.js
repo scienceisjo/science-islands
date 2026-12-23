@@ -5,13 +5,12 @@
 (function() {
     try {
         var U = "https://vbvtnmnodeoocbbjauap.supabase.co";
-        var K = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZidnRubW5vZGVvb2NiYmphdWFwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzk0OTQ0OTYsImV4cCI6MjA5NTA3MDQ5Nn0.dvuRrt3qw2Tya_QwGbcXrmGPdfDgI4xmgyH8UjU73Nc";
+        var K = "sb_publishable_ErWOtUHnPmpi-_895tj7ww_IwEZmAPN";
         var APP = window.ISLAND_APP || "sparkle-island",
             PAGE = "index";
         var H = {
             "Content-Type": "application/json",
-            "apikey": K,
-            "Authorization": "Bearer " + K
+            "apikey": K
         };
         var line = document.getElementById("visitLine");
         var n = function(v) {
